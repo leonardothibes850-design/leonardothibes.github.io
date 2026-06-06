@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leonardo Thibes - Artista</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#111;
+    color:white;
+}
+header{
+    text-align:center;
+    padding:60px 20px;
+    background:#000;
+}
+h1{
+    font-size:48px;
+}
+section{
+    padding:40px;
+    max-width:900px;
+    margin:auto;
+}
+.card{
+    background:#1c1c1c;
+    padding:20px;
+    border-radius:15px;
+    margin-top:20px;
+}
+a{
+    color:#00ff88;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Leonardo Thibes</h1>
+    <p>Artista • Música • Entretenimento</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>Sobre Mim</h2>
+        <p>Bem-vindo ao meu site oficial. Aqui você encontra minhas músicas, projetos e novidades.</p>
+    </div>
+
+    <div class="card">
+        <h2>Contato</h2>
+        <p>Email: leonardothibes850@gmail.com</p>
+        <a href="mailto:leonardothibes850@gmail.com">Enviar Email</a>
+    </div>
+
+    <div class="card">
+        <h2>Redes Sociais</h2>
+        <p>Instagram, TikTok, YouTube e Spotify.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Leonardo Thibes - Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
